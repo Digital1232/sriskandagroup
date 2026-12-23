@@ -1,4 +1,4 @@
-(() => {
+ for (() => {
   const $ = (s, c = document) => c.querySelector(s);
   const $$ = (s, c = document) => [...c.querySelectorAll(s)];
   const root = document.documentElement;
@@ -307,18 +307,18 @@
   const setStatus = (msg, kind) => { status.textContent = msg; status.dataset.kind = kind || ''; };
   const sentFlag = new URLSearchParams(location.search).get('sent');
   if (sentFlag === '1') setStatus('Thank you! Your enquiry has been sent. Our team will get back to you shortly.', 'ok');
-  if (sentFlag === '0') setStatus('Sorry, your enquiry could not be sent. Please call or WhatsApp us on +91 93842 19282.', 'error');
+  if (sentFlag === '0') setStatus('Sorry, your enquiry could not be sent. Please call or WhatsApp us on +91 89807 24568.', 'error');
   form.addEventListener('submit', async e => {
     e.preventDefault();
     if (!validate()) return;
     sendBtn.disabled = true; sendBtn.textContent = 'Sending…'; setStatus('', '');
     try {
       const res = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
-      const data = await res.json().catch(() => ({ ok: false, message: 'Sorry, something went wrong. Please call or WhatsApp us on +91 93842 19282.' }));
+      const data = await res.json().catch(() => ({ ok: false, message: 'Sorry, something went wrong. Please call or WhatsApp us on +91 89807 24568.' }));
       setStatus(data.message, data.ok ? 'ok' : 'error');
       if (data.ok) { form.reset(); form.elements.started.value = Date.now(); }
     } catch {
-      setStatus('Could not reach the server. Please check your connection, or WhatsApp us on +91 93842 19282.', 'error');
+      setStatus('Could not reach the server. Please check your connection, or WhatsApp us on +91 89807 24568.', 'error');
     } finally {
       sendBtn.disabled = false; sendBtn.innerHTML = sendLabel;
     }
@@ -326,7 +326,7 @@
   $('#sendWa').addEventListener('click', () => {
     if (!validate()) return;
     status.textContent = 'Continue in WhatsApp to review and send your enquiry. Your message has not been sent from this page.';
-    window.open(`https://wa.me/919384219282?text=${encodeURIComponent(compose())}`, '_blank', 'noopener');
+    window.open(`https://wa.me/918980724568?text=${encodeURIComponent(compose())}`, '_blank', 'noopener');
   });
   }
 })();

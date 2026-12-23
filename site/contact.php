@@ -104,7 +104,7 @@ $store = sys_get_temp_dir() . '/sriskanda_form_' . md5($ip) . '.json';
 $hits  = is_file($store) ? (json_decode((string)@file_get_contents($store), true) ?: []) : [];
 $hits  = array_values(array_filter($hits, fn($t) => $t > time() - 3600));
 if (count($hits) >= MAX_PER_HOUR) {
-    respond(false, 'Too many enquiries from this connection. Please call or WhatsApp us on +91 93842 19282.', 429);
+    respond(false, 'Too many enquiries from this connection. Please call or WhatsApp us on +91 89807 24568.', 429);
 }
 
 // Validate
@@ -166,7 +166,7 @@ if ($useSmtp) {
 }
 
 if (!$sent) {
-    respond(false, 'Sorry, your enquiry could not be sent right now. Please call or WhatsApp us on +91 93842 19282.', 500);
+    respond(false, 'Sorry, your enquiry could not be sent right now. Please call or WhatsApp us on +91 89807 24568.', 500);
 }
 
 $hits[] = time();
