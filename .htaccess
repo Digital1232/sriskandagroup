@@ -1,0 +1,30 @@
+# Route requests from repository root to the built website in /site/
+Options -Indexes -MultiViews
+DirectoryIndex index.html index.php
+ErrorDocument 404 /site/404.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # Block direct access to non-public repository folders
+  RewriteRule ^(\.git|\.claude|src|tools|review)(/|$) - [F,L]
+
+  # One address for the site: https, without www
+  RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+  RewriteRule ^ https://%1%{REQUEST_URI} [L,R=301,NE]
+  RewriteCond %{HTTPS} off
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301,NE]
+
+  # Stop if already rewritten into /site/
+  RewriteRule ^site(/|$) - [L]
+
+  # Serve clean folder routes directly without exposing /site/
+  RewriteCond %{DOCUMENT_ROOT}/site/$1/index.html -f
+  RewriteRule ^([^/]+)/?$ site/$1/index.html [L]
+
+  # Route homepage and all other assets/files into /site/
+  RewriteRule ^$ site/index.html [L]
+  RewriteRule ^(.*)$ site/$1 [L]
+</IfModule>
