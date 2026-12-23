@@ -1,0 +1,27 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "sriskanda-site",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "5179",
+        "--directory",
+        "E:/Broucher/site"
+      ],
+      "port": 5179
+    },
+    {
+      "name": "sriskanda-site-preview",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "tools/serve.py",
+        "5181"
+      ],
+      "port": 5181,
+      "autoPort": false
+    }
+  ]
+}

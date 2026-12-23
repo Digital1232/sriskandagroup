@@ -1,0 +1,9 @@
+# Real mailbox password lives here - never commit (see mail-config.example.php)
+site/mail-config.php
+
+# Upload packages, generated from site/
+*.zip
+upload-parts/
+
+__pycache__/
+*.pyc

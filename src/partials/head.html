@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}" />
+  <meta name="robots" content="{{robots}}" />
+  <link rel="canonical" href="{{canonical}}" />
+  <meta property="og:url" content="{{canonical}}" />
+  <meta name="theme-color" content="#18233F" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('ss-theme');
+        if (!t) t = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', t);
+        document.querySelector('meta[name=theme-color]').content = t === 'light' ? '#FBF9F5' : '#18233F';
+      } catch (e) {}
+    })();
+  </script>
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Sri Skanda Interiors &amp; Enterprises" />
+  <meta property="og:title" content="{{title}}" />
+  <meta property="og:description" content="{{description}}" />
+  <meta property="og:image" content="{{og_image}}" />
+  <link rel="icon" type="image/png" href="assets/img/mark-enterprises.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css?v=20261223a" />
+  <link rel="stylesheet" href="assets/css/premium.css?v=20261223a" />
+</head>
+<body class="page-{{page}}">

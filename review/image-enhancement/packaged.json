@@ -1,0 +1,820 @@
+[
+  {
+    "source": "assets/img/cmc-1.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/cmc-1.webp",
+    "original_size": [
+      474,
+      861
+    ],
+    "enhanced_size": [
+      930,
+      1691
+    ],
+    "original_bytes": 48810,
+    "enhanced_bytes": 144866,
+    "aspect_ratio_difference": 0.001
+  },
+  {
+    "source": "assets/img/harivu-1.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/harivu-1.webp",
+    "original_size": [
+      499,
+      370
+    ],
+    "enhanced_size": [
+      1456,
+      1080
+    ],
+    "original_bytes": 40079,
+    "enhanced_bytes": 173026,
+    "aspect_ratio_difference": 0.00037
+  },
+  {
+    "source": "assets/img/harivu-2.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/harivu-2.webp",
+    "original_size": [
+      499,
+      370
+    ],
+    "enhanced_size": [
+      1456,
+      1080
+    ],
+    "original_bytes": 40633,
+    "enhanced_bytes": 177170,
+    "aspect_ratio_difference": 0.00037
+  },
+  {
+    "source": "assets/img/home-hero.png",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/home-hero.webp",
+    "original_size": [
+      1446,
+      1088
+    ],
+    "enhanced_size": [
+      1445,
+      1088
+    ],
+    "original_bytes": 2296792,
+    "enhanced_bytes": 271004,
+    "aspect_ratio_difference": 0.00069
+  },
+  {
+    "source": "assets/img/projects/capgemini-01.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/capgemini-01.webp",
+    "original_size": [
+      1280,
+      960
+    ],
+    "enhanced_size": [
+      1448,
+      1086
+    ],
+    "original_bytes": 168067,
+    "enhanced_bytes": 307378,
+    "aspect_ratio_difference": 0.0
+  },
+  {
+    "source": "assets/img/projects/capgemini-02.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/capgemini-02.webp",
+    "original_size": [
+      1280,
+      960
+    ],
+    "enhanced_size": [
+      1448,
+      1086
+    ],
+    "original_bytes": 132687,
+    "enhanced_bytes": 242694,
+    "aspect_ratio_difference": 0.0
+  },
+  {
+    "source": "assets/img/projects/capgemini-03.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/capgemini-03.webp",
+    "original_size": [
+      1280,
+      960
+    ],
+    "enhanced_size": [
+      1448,
+      1086
+    ],
+    "original_bytes": 161836,
+    "enhanced_bytes": 291028,
+    "aspect_ratio_difference": 0.0
+  },
+  {
+    "source": "assets/img/projects/capgemini-04.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/capgemini-04.webp",
+    "original_size": [
+      1280,
+      960
+    ],
+    "enhanced_size": [
+      1448,
+      1086
+    ],
+    "original_bytes": 149393,
+    "enhanced_bytes": 237048,
+    "aspect_ratio_difference": 0.0
+  },
+  {
+    "source": "assets/img/projects/capgemini-05.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/capgemini-05.webp",
+    "original_size": [
+      1280,
+      960
+    ],
+    "enhanced_size": [
+      1448,
+      1086
+    ],
+    "original_bytes": 166276,
+    "enhanced_bytes": 284148,
+    "aspect_ratio_difference": 0.0
+  },
+  {
+    "source": "assets/img/projects/capgemini-06.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/capgemini-06.webp",
+    "original_size": [
+      1280,
+      960
+    ],
+    "enhanced_size": [
+      1448,
+      1086
+    ],
+    "original_bytes": 174806,
+    "enhanced_bytes": 282420,
+    "aspect_ratio_difference": 0.0
+  },
+  {
+    "source": "assets/img/projects/capgemini-07.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/capgemini-07.webp",
+    "original_size": [
+      1280,
+      960
+    ],
+    "enhanced_size": [
+      1448,
+      1086
+    ],
+    "original_bytes": 159759,
+    "enhanced_bytes": 313676,
+    "aspect_ratio_difference": 0.0
+  },
+  {
+    "source": "assets/img/projects/capgemini-08.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/capgemini-08.webp",
+    "original_size": [
+      1280,
+      960
+    ],
+    "enhanced_size": [
+      1448,
+      1086
+    ],
+    "original_bytes": 148588,
+    "enhanced_bytes": 288214,
+    "aspect_ratio_difference": 0.0
+  },
+  {
+    "source": "assets/img/projects/capgemini-09.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/capgemini-09.webp",
+    "original_size": [
+      1280,
+      960
+    ],
+    "enhanced_size": [
+      1448,
+      1086
+    ],
+    "original_bytes": 138193,
+    "enhanced_bytes": 247184,
+    "aspect_ratio_difference": 0.0
+  },
+  {
+    "source": "assets/img/projects/capgemini-10.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/capgemini-10.webp",
+    "original_size": [
+      1280,
+      960
+    ],
+    "enhanced_size": [
+      1448,
+      1086
+    ],
+    "original_bytes": 120383,
+    "enhanced_bytes": 219266,
+    "aspect_ratio_difference": 0.0
+  },
+  {
+    "source": "assets/img/projects/capgemini-11.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/capgemini-11.webp",
+    "original_size": [
+      1280,
+      960
+    ],
+    "enhanced_size": [
+      1448,
+      1086
+    ],
+    "original_bytes": 206689,
+    "enhanced_bytes": 355614,
+    "aspect_ratio_difference": 0.0
+  },
+  {
+    "source": "assets/img/projects/capgemini-12.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/capgemini-12.webp",
+    "original_size": [
+      1280,
+      960
+    ],
+    "enhanced_size": [
+      1448,
+      1086
+    ],
+    "original_bytes": 157438,
+    "enhanced_bytes": 245268,
+    "aspect_ratio_difference": 0.0
+  },
+  {
+    "source": "assets/img/projects/capgemini-13.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/capgemini-13.webp",
+    "original_size": [
+      1280,
+      960
+    ],
+    "enhanced_size": [
+      1448,
+      1086
+    ],
+    "original_bytes": 143572,
+    "enhanced_bytes": 211380,
+    "aspect_ratio_difference": 0.0
+  },
+  {
+    "source": "assets/img/projects/capgemini-14.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/capgemini-14.webp",
+    "original_size": [
+      1280,
+      960
+    ],
+    "enhanced_size": [
+      1448,
+      1086
+    ],
+    "original_bytes": 162546,
+    "enhanced_bytes": 269090,
+    "aspect_ratio_difference": 0.0
+  },
+  {
+    "source": "assets/img/projects/cmc-01.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/cmc-01.webp",
+    "original_size": [
+      899,
+      1599
+    ],
+    "enhanced_size": [
+      940,
+      1672
+    ],
+    "original_bytes": 120585,
+    "enhanced_bytes": 264932,
+    "aspect_ratio_difference": 5e-05
+  },
+  {
+    "source": "assets/img/projects/cmc-02.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/cmc-02.webp",
+    "original_size": [
+      899,
+      1599
+    ],
+    "enhanced_size": [
+      940,
+      1672
+    ],
+    "original_bytes": 117967,
+    "enhanced_bytes": 245678,
+    "aspect_ratio_difference": 5e-05
+  },
+  {
+    "source": "assets/img/projects/cmc-03.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/cmc-03.webp",
+    "original_size": [
+      899,
+      1599
+    ],
+    "enhanced_size": [
+      940,
+      1672
+    ],
+    "original_bytes": 94293,
+    "enhanced_bytes": 266106,
+    "aspect_ratio_difference": 5e-05
+  },
+  {
+    "source": "assets/img/projects/escrow-01.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/escrow-01.webp",
+    "original_size": [
+      1600,
+      1200
+    ],
+    "enhanced_size": [
+      1448,
+      1086
+    ],
+    "original_bytes": 192177,
+    "enhanced_bytes": 218514,
+    "aspect_ratio_difference": 0.0
+  },
+  {
+    "source": "assets/img/projects/escrow-02.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/escrow-02.webp",
+    "original_size": [
+      1200,
+      1600
+    ],
+    "enhanced_size": [
+      1086,
+      1448
+    ],
+    "original_bytes": 228967,
+    "enhanced_bytes": 296976,
+    "aspect_ratio_difference": 0.0
+  },
+  {
+    "source": "assets/img/projects/escrow-03.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/escrow-03.webp",
+    "original_size": [
+      1600,
+      1200
+    ],
+    "enhanced_size": [
+      1448,
+      1086
+    ],
+    "original_bytes": 238800,
+    "enhanced_bytes": 297712,
+    "aspect_ratio_difference": 0.0
+  },
+  {
+    "source": "assets/img/projects/escrow-04.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/escrow-04.webp",
+    "original_size": [
+      1600,
+      1200
+    ],
+    "enhanced_size": [
+      1448,
+      1086
+    ],
+    "original_bytes": 127600,
+    "enhanced_bytes": 196194,
+    "aspect_ratio_difference": 0.0
+  },
+  {
+    "source": "assets/img/projects/escrow-05.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/escrow-05.webp",
+    "original_size": [
+      1200,
+      1600
+    ],
+    "enhanced_size": [
+      1086,
+      1448
+    ],
+    "original_bytes": 251795,
+    "enhanced_bytes": 325412,
+    "aspect_ratio_difference": 0.0
+  },
+  {
+    "source": "assets/img/projects/escrow-06.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/escrow-06.webp",
+    "original_size": [
+      1200,
+      1600
+    ],
+    "enhanced_size": [
+      1086,
+      1448
+    ],
+    "original_bytes": 193379,
+    "enhanced_bytes": 241648,
+    "aspect_ratio_difference": 0.0
+  },
+  {
+    "source": "assets/img/projects/escrow-07.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/escrow-07.webp",
+    "original_size": [
+      1200,
+      1600
+    ],
+    "enhanced_size": [
+      1086,
+      1448
+    ],
+    "original_bytes": 163763,
+    "enhanced_bytes": 142276,
+    "aspect_ratio_difference": 0.0
+  },
+  {
+    "source": "assets/img/projects/escrow-08.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/escrow-08.webp",
+    "original_size": [
+      1200,
+      1600
+    ],
+    "enhanced_size": [
+      1086,
+      1448
+    ],
+    "original_bytes": 152906,
+    "enhanced_bytes": 154658,
+    "aspect_ratio_difference": 0.0
+  },
+  {
+    "source": "assets/img/projects/escrow-09.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/escrow-09.webp",
+    "original_size": [
+      1200,
+      1600
+    ],
+    "enhanced_size": [
+      1086,
+      1448
+    ],
+    "original_bytes": 130627,
+    "enhanced_bytes": 106570,
+    "aspect_ratio_difference": 0.0
+  },
+  {
+    "source": "assets/img/projects/escrow-10.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/escrow-10.webp",
+    "original_size": [
+      1200,
+      1600
+    ],
+    "enhanced_size": [
+      1086,
+      1448
+    ],
+    "original_bytes": 132117,
+    "enhanced_bytes": 124064,
+    "aspect_ratio_difference": 0.0
+  },
+  {
+    "source": "assets/img/projects/escrow-11.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/escrow-11.webp",
+    "original_size": [
+      1600,
+      1200
+    ],
+    "enhanced_size": [
+      1448,
+      1086
+    ],
+    "original_bytes": 205294,
+    "enhanced_bytes": 226838,
+    "aspect_ratio_difference": 0.0
+  },
+  {
+    "source": "assets/img/projects/escrow-12.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/escrow-12.webp",
+    "original_size": [
+      1600,
+      1200
+    ],
+    "enhanced_size": [
+      1448,
+      1086
+    ],
+    "original_bytes": 157704,
+    "enhanced_bytes": 139210,
+    "aspect_ratio_difference": 0.0
+  },
+  {
+    "source": "assets/img/projects/escrow-13.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/escrow-13.webp",
+    "original_size": [
+      1600,
+      1200
+    ],
+    "enhanced_size": [
+      1448,
+      1086
+    ],
+    "original_bytes": 236444,
+    "enhanced_bytes": 294578,
+    "aspect_ratio_difference": 0.0
+  },
+  {
+    "source": "assets/img/projects/escrow-14.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/escrow-14.webp",
+    "original_size": [
+      1600,
+      1200
+    ],
+    "enhanced_size": [
+      1448,
+      1086
+    ],
+    "original_bytes": 181733,
+    "enhanced_bytes": 251750,
+    "aspect_ratio_difference": 0.0
+  },
+  {
+    "source": "assets/img/projects/escrow-15.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/escrow-15.webp",
+    "original_size": [
+      1600,
+      1200
+    ],
+    "enhanced_size": [
+      1448,
+      1086
+    ],
+    "original_bytes": 148215,
+    "enhanced_bytes": 163768,
+    "aspect_ratio_difference": 0.0
+  },
+  {
+    "source": "assets/img/projects/escrow-16.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/escrow-16.webp",
+    "original_size": [
+      1600,
+      1200
+    ],
+    "enhanced_size": [
+      1448,
+      1086
+    ],
+    "original_bytes": 228371,
+    "enhanced_bytes": 264270,
+    "aspect_ratio_difference": 0.0
+  },
+  {
+    "source": "assets/img/projects/morae-01.jpg",
+    "aliases": [
+      "assets/img/projects/morae-09.jpg"
+    ],
+    "enhanced": "assets/img/enhanced/projects/morae-01.webp",
+    "original_size": [
+      1280,
+      575
+    ],
+    "enhanced_size": [
+      1871,
+      840
+    ],
+    "original_bytes": 93947,
+    "enhanced_bytes": 262288,
+    "aspect_ratio_difference": 0.00058
+  },
+  {
+    "source": "assets/img/projects/morae-02.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/morae-02.webp",
+    "original_size": [
+      1280,
+      575
+    ],
+    "enhanced_size": [
+      1871,
+      840
+    ],
+    "original_bytes": 95192,
+    "enhanced_bytes": 234954,
+    "aspect_ratio_difference": 0.00058
+  },
+  {
+    "source": "assets/img/projects/morae-03.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/morae-03.webp",
+    "original_size": [
+      1280,
+      575
+    ],
+    "enhanced_size": [
+      1871,
+      840
+    ],
+    "original_bytes": 65259,
+    "enhanced_bytes": 127396,
+    "aspect_ratio_difference": 0.00058
+  },
+  {
+    "source": "assets/img/projects/morae-04.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/morae-04.webp",
+    "original_size": [
+      1280,
+      575
+    ],
+    "enhanced_size": [
+      1871,
+      840
+    ],
+    "original_bytes": 54082,
+    "enhanced_bytes": 161464,
+    "aspect_ratio_difference": 0.00058
+  },
+  {
+    "source": "assets/img/projects/morae-05.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/morae-05.webp",
+    "original_size": [
+      1280,
+      575
+    ],
+    "enhanced_size": [
+      1871,
+      840
+    ],
+    "original_bytes": 100681,
+    "enhanced_bytes": 332704,
+    "aspect_ratio_difference": 0.00058
+  },
+  {
+    "source": "assets/img/projects/morae-06.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/morae-06.webp",
+    "original_size": [
+      1280,
+      575
+    ],
+    "enhanced_size": [
+      1871,
+      840
+    ],
+    "original_bytes": 96334,
+    "enhanced_bytes": 290452,
+    "aspect_ratio_difference": 0.00058
+  },
+  {
+    "source": "assets/img/projects/morae-07.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/morae-07.webp",
+    "original_size": [
+      1280,
+      575
+    ],
+    "enhanced_size": [
+      1871,
+      840
+    ],
+    "original_bytes": 80781,
+    "enhanced_bytes": 188960,
+    "aspect_ratio_difference": 0.00058
+  },
+  {
+    "source": "assets/img/projects/morae-08.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/morae-08.webp",
+    "original_size": [
+      1280,
+      575
+    ],
+    "enhanced_size": [
+      1871,
+      840
+    ],
+    "original_bytes": 52931,
+    "enhanced_bytes": 132814,
+    "aspect_ratio_difference": 0.00058
+  },
+  {
+    "source": "assets/img/projects/sitimes-01.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/sitimes-01.webp",
+    "original_size": [
+      1280,
+      963
+    ],
+    "enhanced_size": [
+      1446,
+      1088
+    ],
+    "original_bytes": 165372,
+    "enhanced_bytes": 341154,
+    "aspect_ratio_difference": 0.0001
+  },
+  {
+    "source": "assets/img/projects/sitimes-02.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/sitimes-02.webp",
+    "original_size": [
+      1280,
+      963
+    ],
+    "enhanced_size": [
+      1446,
+      1088
+    ],
+    "original_bytes": 142643,
+    "enhanced_bytes": 235294,
+    "aspect_ratio_difference": 0.0001
+  },
+  {
+    "source": "assets/img/projects/sitimes-03.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/sitimes-03.webp",
+    "original_size": [
+      1280,
+      963
+    ],
+    "enhanced_size": [
+      1446,
+      1088
+    ],
+    "original_bytes": 164236,
+    "enhanced_bytes": 261144,
+    "aspect_ratio_difference": 0.0001
+  },
+  {
+    "source": "assets/img/projects/sitimes-04.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/projects/sitimes-04.webp",
+    "original_size": [
+      1280,
+      963
+    ],
+    "enhanced_size": [
+      1446,
+      1088
+    ],
+    "original_bytes": 186413,
+    "enhanced_bytes": 329016,
+    "aspect_ratio_difference": 0.0001
+  },
+  {
+    "source": "assets/img/team-1.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/team-1.webp",
+    "original_size": [
+      2343,
+      1504
+    ],
+    "enhanced_size": [
+      1566,
+      1004
+    ],
+    "original_bytes": 533808,
+    "enhanced_bytes": 250628,
+    "aspect_ratio_difference": 0.00123
+  },
+  {
+    "source": "assets/img/team-2.jpg",
+    "aliases": [],
+    "enhanced": "assets/img/enhanced/team-2.webp",
+    "original_size": [
+      2480,
+      1096
+    ],
+    "enhanced_size": [
+      1886,
+      834
+    ],
+    "original_bytes": 381851,
+    "enhanced_bytes": 207748,
+    "aspect_ratio_difference": 0.00061
+  }
+]

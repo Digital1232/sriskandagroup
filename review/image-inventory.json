@@ -1,0 +1,408 @@
+[
+  {
+    "path": "assets/img/cmc-1.jpg",
+    "width": 474,
+    "height": 861,
+    "kb": 48,
+    "hash": "c64cd1b52f53"
+  },
+  {
+    "path": "assets/img/harivu-1.jpg",
+    "width": 499,
+    "height": 370,
+    "kb": 39,
+    "hash": "b80c6f7dac40"
+  },
+  {
+    "path": "assets/img/harivu-2.jpg",
+    "width": 499,
+    "height": 370,
+    "kb": 40,
+    "hash": "26e78e8d5ed6"
+  },
+  {
+    "path": "assets/img/home-hero.png",
+    "width": 1446,
+    "height": 1088,
+    "kb": 2243,
+    "hash": "8c531d8140df"
+  },
+  {
+    "path": "assets/img/logo-enterprises-light.png",
+    "width": 599,
+    "height": 468,
+    "kb": 294,
+    "hash": "a09b81d95659"
+  },
+  {
+    "path": "assets/img/logo-enterprises.png",
+    "width": 599,
+    "height": 468,
+    "kb": 322,
+    "hash": "eff90c7f6052"
+  },
+  {
+    "path": "assets/img/logo-interiors-light.png",
+    "width": 605,
+    "height": 468,
+    "kb": 284,
+    "hash": "76623b9805c8"
+  },
+  {
+    "path": "assets/img/logo-interiors.png",
+    "width": 605,
+    "height": 468,
+    "kb": 310,
+    "hash": "2f6626423ebb"
+  },
+  {
+    "path": "assets/img/mark-enterprises-light.png",
+    "width": 494,
+    "height": 234,
+    "kb": 136,
+    "hash": "554f6172adc5"
+  },
+  {
+    "path": "assets/img/mark-enterprises.png",
+    "width": 494,
+    "height": 234,
+    "kb": 143,
+    "hash": "e7e43b8bbf30"
+  },
+  {
+    "path": "assets/img/projects/capgemini-01.jpg",
+    "width": 1280,
+    "height": 960,
+    "kb": 164,
+    "hash": "e8b350d4f0f9"
+  },
+  {
+    "path": "assets/img/projects/capgemini-02.jpg",
+    "width": 1280,
+    "height": 960,
+    "kb": 130,
+    "hash": "3088f39e7e05"
+  },
+  {
+    "path": "assets/img/projects/capgemini-03.jpg",
+    "width": 1280,
+    "height": 960,
+    "kb": 158,
+    "hash": "94d84c456a46"
+  },
+  {
+    "path": "assets/img/projects/capgemini-04.jpg",
+    "width": 1280,
+    "height": 960,
+    "kb": 146,
+    "hash": "700bf7d6c0c4"
+  },
+  {
+    "path": "assets/img/projects/capgemini-05.jpg",
+    "width": 1280,
+    "height": 960,
+    "kb": 162,
+    "hash": "feb9b6599a55"
+  },
+  {
+    "path": "assets/img/projects/capgemini-06.jpg",
+    "width": 1280,
+    "height": 960,
+    "kb": 171,
+    "hash": "112f987ddbcb"
+  },
+  {
+    "path": "assets/img/projects/capgemini-07.jpg",
+    "width": 1280,
+    "height": 960,
+    "kb": 156,
+    "hash": "4e70532a6247"
+  },
+  {
+    "path": "assets/img/projects/capgemini-08.jpg",
+    "width": 1280,
+    "height": 960,
+    "kb": 145,
+    "hash": "acfee50e3bf6"
+  },
+  {
+    "path": "assets/img/projects/capgemini-09.jpg",
+    "width": 1280,
+    "height": 960,
+    "kb": 135,
+    "hash": "48e6932051df"
+  },
+  {
+    "path": "assets/img/projects/capgemini-10.jpg",
+    "width": 1280,
+    "height": 960,
+    "kb": 118,
+    "hash": "48e1a6de84da"
+  },
+  {
+    "path": "assets/img/projects/capgemini-11.jpg",
+    "width": 1280,
+    "height": 960,
+    "kb": 202,
+    "hash": "9f6baf489fb7"
+  },
+  {
+    "path": "assets/img/projects/capgemini-12.jpg",
+    "width": 1280,
+    "height": 960,
+    "kb": 154,
+    "hash": "28c31acda5e9"
+  },
+  {
+    "path": "assets/img/projects/capgemini-13.jpg",
+    "width": 1280,
+    "height": 960,
+    "kb": 140,
+    "hash": "6f9987ded6ba"
+  },
+  {
+    "path": "assets/img/projects/capgemini-14.jpg",
+    "width": 1280,
+    "height": 960,
+    "kb": 159,
+    "hash": "1c8b0d442955"
+  },
+  {
+    "path": "assets/img/projects/cmc-01.jpg",
+    "width": 899,
+    "height": 1599,
+    "kb": 118,
+    "hash": "049d295d035a"
+  },
+  {
+    "path": "assets/img/projects/cmc-02.jpg",
+    "width": 899,
+    "height": 1599,
+    "kb": 115,
+    "hash": "8c44058cebb5"
+  },
+  {
+    "path": "assets/img/projects/cmc-03.jpg",
+    "width": 899,
+    "height": 1599,
+    "kb": 92,
+    "hash": "a57f5ddc56bc"
+  },
+  {
+    "path": "assets/img/projects/escrow-01.jpg",
+    "width": 1600,
+    "height": 1200,
+    "kb": 188,
+    "hash": "789bcf49f4ac"
+  },
+  {
+    "path": "assets/img/projects/escrow-02.jpg",
+    "width": 1200,
+    "height": 1600,
+    "kb": 224,
+    "hash": "1f0c5f409fc1"
+  },
+  {
+    "path": "assets/img/projects/escrow-03.jpg",
+    "width": 1600,
+    "height": 1200,
+    "kb": 233,
+    "hash": "58e5d4a329fd"
+  },
+  {
+    "path": "assets/img/projects/escrow-04.jpg",
+    "width": 1600,
+    "height": 1200,
+    "kb": 125,
+    "hash": "327c09368371"
+  },
+  {
+    "path": "assets/img/projects/escrow-05.jpg",
+    "width": 1200,
+    "height": 1600,
+    "kb": 246,
+    "hash": "ea6fc5fc757b"
+  },
+  {
+    "path": "assets/img/projects/escrow-06.jpg",
+    "width": 1200,
+    "height": 1600,
+    "kb": 189,
+    "hash": "38147a615de9"
+  },
+  {
+    "path": "assets/img/projects/escrow-07.jpg",
+    "width": 1200,
+    "height": 1600,
+    "kb": 160,
+    "hash": "5e61ae5d3a38"
+  },
+  {
+    "path": "assets/img/projects/escrow-08.jpg",
+    "width": 1200,
+    "height": 1600,
+    "kb": 149,
+    "hash": "39d649759125"
+  },
+  {
+    "path": "assets/img/projects/escrow-09.jpg",
+    "width": 1200,
+    "height": 1600,
+    "kb": 128,
+    "hash": "c2c80b50d58e"
+  },
+  {
+    "path": "assets/img/projects/escrow-10.jpg",
+    "width": 1200,
+    "height": 1600,
+    "kb": 129,
+    "hash": "7d1e0cb0cd17"
+  },
+  {
+    "path": "assets/img/projects/escrow-11.jpg",
+    "width": 1600,
+    "height": 1200,
+    "kb": 200,
+    "hash": "b1586f7f18fe"
+  },
+  {
+    "path": "assets/img/projects/escrow-12.jpg",
+    "width": 1600,
+    "height": 1200,
+    "kb": 154,
+    "hash": "5a98e62a0eb0"
+  },
+  {
+    "path": "assets/img/projects/escrow-13.jpg",
+    "width": 1600,
+    "height": 1200,
+    "kb": 231,
+    "hash": "79114f4cc0af"
+  },
+  {
+    "path": "assets/img/projects/escrow-14.jpg",
+    "width": 1600,
+    "height": 1200,
+    "kb": 177,
+    "hash": "9a3b9a3cd695"
+  },
+  {
+    "path": "assets/img/projects/escrow-15.jpg",
+    "width": 1600,
+    "height": 1200,
+    "kb": 145,
+    "hash": "cca75113ffee"
+  },
+  {
+    "path": "assets/img/projects/escrow-16.jpg",
+    "width": 1600,
+    "height": 1200,
+    "kb": 223,
+    "hash": "5710330cff59"
+  },
+  {
+    "path": "assets/img/projects/morae-01.jpg",
+    "width": 1280,
+    "height": 575,
+    "kb": 92,
+    "hash": "6ab0dbf159e7"
+  },
+  {
+    "path": "assets/img/projects/morae-02.jpg",
+    "width": 1280,
+    "height": 575,
+    "kb": 93,
+    "hash": "a609297e9e21"
+  },
+  {
+    "path": "assets/img/projects/morae-03.jpg",
+    "width": 1280,
+    "height": 575,
+    "kb": 64,
+    "hash": "e8f182f790fb"
+  },
+  {
+    "path": "assets/img/projects/morae-04.jpg",
+    "width": 1280,
+    "height": 575,
+    "kb": 53,
+    "hash": "29e270f3acca"
+  },
+  {
+    "path": "assets/img/projects/morae-05.jpg",
+    "width": 1280,
+    "height": 575,
+    "kb": 98,
+    "hash": "8c394d40e21e"
+  },
+  {
+    "path": "assets/img/projects/morae-06.jpg",
+    "width": 1280,
+    "height": 575,
+    "kb": 94,
+    "hash": "525f8f77e844"
+  },
+  {
+    "path": "assets/img/projects/morae-07.jpg",
+    "width": 1280,
+    "height": 575,
+    "kb": 79,
+    "hash": "9c66c14ae5f7"
+  },
+  {
+    "path": "assets/img/projects/morae-08.jpg",
+    "width": 1280,
+    "height": 575,
+    "kb": 52,
+    "hash": "ee8272e2e894"
+  },
+  {
+    "path": "assets/img/projects/morae-09.jpg",
+    "width": 1280,
+    "height": 575,
+    "kb": 92,
+    "hash": "6ab0dbf159e7"
+  },
+  {
+    "path": "assets/img/projects/sitimes-01.jpg",
+    "width": 1280,
+    "height": 963,
+    "kb": 161,
+    "hash": "073ba2e1078c"
+  },
+  {
+    "path": "assets/img/projects/sitimes-02.jpg",
+    "width": 1280,
+    "height": 963,
+    "kb": 139,
+    "hash": "e281510ab168"
+  },
+  {
+    "path": "assets/img/projects/sitimes-03.jpg",
+    "width": 1280,
+    "height": 963,
+    "kb": 160,
+    "hash": "a7318c885852"
+  },
+  {
+    "path": "assets/img/projects/sitimes-04.jpg",
+    "width": 1280,
+    "height": 963,
+    "kb": 182,
+    "hash": "1db3c13d6f7e"
+  },
+  {
+    "path": "assets/img/team-1.jpg",
+    "width": 2343,
+    "height": 1504,
+    "kb": 521,
+    "hash": "c155c3f06caf"
+  },
+  {
+    "path": "assets/img/team-2.jpg",
+    "width": 2480,
+    "height": 1096,
+    "kb": 373,
+    "hash": "91a994bb4fa1"
+  }
+]
