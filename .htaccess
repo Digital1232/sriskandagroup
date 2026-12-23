@@ -1,30 +1,53 @@
-# Route requests from repository root to the built website in /site/
-Options -Indexes -MultiViews
+# Sri Skanda website — Hostinger
+# Pages live in folders (/about/ -> about/index.html), so they open even without the rules below.
 DirectoryIndex index.html index.php
-ErrorDocument 404 /site/404.html
+Options -Indexes -MultiViews
+ErrorDocument 404 /404.html
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteBase /
 
-  # Block direct access to non-public repository folders
-  RewriteRule ^(\.git|\.claude|src|tools|review)(/|$) - [F,L]
-
-  # One address for the site: https, without www
+  # 1. One address for the site: https, without www
   RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
   RewriteRule ^ https://%1%{REQUEST_URI} [L,R=301,NE]
+  # (X-Forwarded-Proto: the Hostinger CDN may reach the server over plain http)
   RewriteCond %{HTTPS} off
   RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301,NE]
 
-  # Stop if already rewritten into /site/
-  RewriteRule ^site(/|$) - [L]
+  # 2. Old .html links go to the new address (/about.html -> /about/, /index.html -> /)
+  RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
+  RewriteRule ^index\.html$ / [L,R=301]
+  RewriteCond %{REQUEST_URI} !^/404\.html$ [NC]
+  RewriteCond %{THE_REQUEST} \s/+(about|services|process|team|projects|contact)\.html[\s?] [NC]
+  RewriteRule ^ /%1/ [L,R=301,NE]
+</IfModule>
 
-  # Serve clean folder routes directly without exposing /site/
-  RewriteCond %{DOCUMENT_ROOT}/site/$1/index.html -f
-  RewriteRule ^([^/]+)/?$ site/$1/index.html [L]
+# Keep the mail settings and server config private
+<Files "mail-config.php">
+  Require all denied
+</Files>
+<FilesMatch "^\.ht">
+  Require all denied
+</FilesMatch>
 
-  # Route homepage and all other assets/files into /site/
-  RewriteRule ^$ site/index.html [L]
-  RewriteRule ^(.*)$ site/$1 [L]
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml application/xml text/plain
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType image/png "access plus 30 days"
+  ExpiresByType image/webp "access plus 30 days"
+  ExpiresByType text/css "access plus 7 days"
+  ExpiresByType application/javascript "access plus 7 days"
+</IfModule>
+
+# Always check for fresh HTML so visitors see updates immediately
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html|php)$">
+    Header set Cache-Control "no-cache, must-revalidate"
+  </FilesMatch>
 </IfModule>
