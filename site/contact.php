@@ -12,7 +12,7 @@
 // Every enquiry goes to all of these addresses (add or remove lines as needed)
 // Destination approved for website enquiries.
 const RECIPIENTS    = [
-    'alexvilpower@gmail.com',
+    'sales@sriskandagroup.in',
 ];
 const SITE_NAME     = 'Sri Skanda Website';
 const SENDER_LOCAL  = 'no-reply';          // no-reply@<your domain>
